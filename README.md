@@ -180,7 +180,7 @@ Subnets provide logical network separation and help control communication betwee
 
 **Screenshot:**
 
-![Subnet Configuration](screenshots/03-subnets.png)
+![Subnet Configuration](screenshots/sbnet.png)
 
 ---
 
@@ -206,7 +206,7 @@ Configured Network Security Groups to control inbound and outbound traffic for A
 
 **Screenshot:**
 
-![Network Security Groups](screenshots/04-nsg.png)
+![Network Security Groups](screenshots/nsg.png)
 
 ---
 
