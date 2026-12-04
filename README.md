@@ -6,7 +6,7 @@
 ![Ubuntu](https://img.shields.io/badge/OS-Ubuntu-E95420)
 ![Python](https://img.shields.io/badge/Backend-Python%20Flask-3776AB)
 ![MySQL](https://img.shields.io/badge/Database-MySQL-4479A1)
-![Architecture](https://img.shields.io/badge/Architecture-Three--Tier-success)
+![Architecture](https://img.shields.io/badge/Architecture-Three--Tier-success) 
 
 ---
 
