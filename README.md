@@ -122,7 +122,7 @@ Created an Azure Resource Group to logically organize and manage all cloud resou
 
 **Screenshot:**
 
-![Resource Group](screenshots/01-resource-group.png)
+![Resource Group](screenshots/rg.png)
 
 ---
 
