@@ -209,6 +209,74 @@ Configured Network Security Groups to control inbound and outbound traffic for A
 ![Network Security Groups](screenshots/nsg.png)
 
 ---
+#### 1. NSG Association
+
+- `nsg-frontend` → Frontend subnet
+- `nsg-backend` → Backend subnet
+- `nsg-database` → Database subnet
+
+  ![NSG Association](screenshots/nsgass.png)
+  ![NSG Association](screenshots/nsgassb.png)
+
+#### 2. Inbound Security Rules
+
+**Rule 1: Allow HTTP Traffic**
+- Priority: 100
+- Source: Application Gateway subnet
+- Destination: Frontend VM
+- Protocol: TCP
+- Port: 80
+- Action: Allow
+- Purpose: Allow web traffic from Application Gateway to frontend.
+
+**Rule 2: Allow SSH from Bastion**
+- Priority: 110
+- Source: AzureBastionSubnet
+- Destination: Virtual Machines
+- Protocol: TCP
+- Port: 22
+- Action: Allow
+- Purpose: Allow secure SSH administration through Azure Bastion.
+  ![NSG Inbound Rules](screenshots/frnsg.png)
+
+**Rule 3: Allow Backend API**
+- Priority: 120
+- Source: Frontend subnet
+- Destination: Backend VM
+- Protocol: TCP
+- Port: 5000
+- Action: Allow
+- Purpose: Allow frontend-to-backend API communication.
+  ![NSG Inbound Rules](screenshots/brnsg.png)
+
+**Rule 4: Allow MySQL Database**
+- Priority: 130
+- Source: Backend subnet
+- Destination: Database
+- Protocol: TCP
+- Port: 3306
+- Action: Allow
+- Purpose: Allow backend-to-database communication.
+  ![NSG Inbound Rules](screenshots/drnsg.png)
+
+#### 3. Outbound Security Rules
+
+Document the configured outbound rules separately, including priority, destination, protocol, port and action.
+
+#### 4. Security Benefits
+
+- Controlled network communication.
+- Restricted unauthorized access.
+- Secure communication between application tiers.
+- Protected database connectivity.
+- Secure VM administration through Bastion.
+
+#### 5. Screenshots
+
+- NSG overview
+- NSG subnet association
+- Individual inbound rules
+- Outbound rules
 
 ### 5.5 Frontend Virtual Machine
 
