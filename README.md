@@ -150,7 +150,7 @@ Created an Azure Virtual Network to provide private network connectivity between
 
 **Screenshot:**
 
-![Virtual Network](screenshots/02-virtual-network.png)
+![Virtual Network](screenshots/screenshots/vnet.png)
 
 ---
 
