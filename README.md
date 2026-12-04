@@ -307,7 +307,7 @@ Deployed an Ubuntu Virtual Machine to host the CloudCart frontend application. C
 
 **Screenshot:**
 
-![Frontend VM](screenshots/05-frontend-vm.png)
+![Frontend VM](screenshots/vms.png)
 
 ---
 
@@ -343,7 +343,7 @@ Deployed a separate Ubuntu Virtual Machine for the CloudCart backend API. Instal
 
 **Screenshot:**
 
-![Backend VM](screenshots/06-backend-vm.png)
+![Backend VM](screenshots/vms.png)
 
 ---
 
@@ -363,7 +363,8 @@ Configured Azure Bastion to provide secure administrative access to Azure Virtua
 
 **Screenshot:**
 
-![Azure Bastion](screenshots/07-bastion.png)
+![Azure Bastion](screenshots/bastion.png)
+![Azure Bastion](screenshots/bastion1.png)
 
 ---
 
@@ -387,7 +388,7 @@ Configured NAT Gateway to provide outbound internet connectivity to associated p
 
 **Screenshot:**
 
-![NAT Gateway](screenshots/08-nat-gateway.png)
+![NAT Gateway](screenshots/nat.png)
 
 ---
 
@@ -417,7 +418,7 @@ Application Gateway provides Layer 7 routing capabilities.
 
 **Screenshot:**
 
-![Application Gateway](screenshots/09-application-gateway.png)
+![Application Gateway](screenshots/agw.png)
 
 ---
 
@@ -446,7 +447,7 @@ Installed and configured MySQL for CloudCart application data storage. Created t
 
 **Screenshot:**
 
-![MySQL Database](screenshots/10-mysql-database.png)
+![MySQL Database](screenshots/data.png)
 
 ---
 
@@ -485,7 +486,9 @@ Included Azure Monitor for infrastructure health, resource metrics and monitorin
 
 **Screenshot:**
 
-![Azure Monitor](screenshots/12-azure-monitor.png)
+![Azure Monitor](screenshots/alet.png)
+
+![Azure Monitor](screenshots/26002.jpg)
 
 ---
 
