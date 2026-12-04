@@ -84,7 +84,8 @@ The primary objective is to gain practical experience in Azure Cloud Administrat
                    MySQL Database
                      ecommerce
 
-![Azure architecture diagram](screenshots/screenshots/CloudCart Azure Three-Tier Architecture (1).png)
+![Azure architecture diagram](screenshots/CloudCart Azure Three-Tier Architecture (1).png)
+
 ```
 
 ### Supporting Azure Infrastructure
@@ -150,7 +151,7 @@ Created an Azure Virtual Network to provide private network connectivity between
 
 **Screenshot:**
 
-![Virtual Network](screenshots/screenshots/vnet.png)
+![Virtual Network](screenshots/vnet.png)
 
 ---
 
