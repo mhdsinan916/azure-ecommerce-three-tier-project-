@@ -83,6 +83,8 @@ The primary objective is to gain practical experience in Azure Cloud Administrat
                   DATABASE TIER
                    MySQL Database
                      ecommerce
+
+![Azure architecture diagram](screenshots/screenshots/CloudCart Azure Three-Tier Architecture (1).png)
 ```
 
 ### Supporting Azure Infrastructure
