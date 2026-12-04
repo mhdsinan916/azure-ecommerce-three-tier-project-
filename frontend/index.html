@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CloudCart | Azure E-Commerce Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">CloudCart<span>.</span></a>
+    <span class="tag">Azure Three-Tier Demo</span>
+    <a class="cart-link" href="#cart">Cart <strong id="cart-count">0</strong></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">SIMPLE. SECURE. CLOUD-POWERED.</p>
+        <h1>Find your next<br><span>everyday essential.</span></h1>
+        <p class="hero-copy">A demonstration online store running on Microsoft Azure.</p>
+        <a class="primary-link" href="#products">Explore products</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="circle"></div><div class="box-art">CC</div>
+      </div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE COLLECTION</p><h2>Featured products</h2></div>
+        <span id="api-status" class="status">Connecting to store…</span>
+      </div>
+      <div id="product-grid" class="product-grid"></div>
+    </section>
+
+    <section class="section cart-section" id="cart">
+      <div class="section-heading"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your cart</h2></div></div>
+      <div id="cart-items" class="cart-items">Your cart is empty.</div>
+      <div class="checkout">
+        <div class="total">Total <strong id="cart-total">$0.00</strong></div>
+        <form id="checkout-form">
+          <input id="customer-name" placeholder="Your name" required maxlength="120">
+          <input id="customer-email" type="email" placeholder="Email address" required maxlength="190">
+          <button type="submit" class="primary-button">Place demo order</button>
+        </form>
+        <p id="checkout-message" role="status"></p>
+        <small>Demo only: no payment is collected.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer>CloudCart · Azure Three-Tier E-Commerce Learning Project</footer>
+  <script src="app.js"></script>
+</body>
+</html>
