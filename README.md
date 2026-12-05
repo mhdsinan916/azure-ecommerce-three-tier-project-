@@ -84,11 +84,9 @@ The primary objective is to gain practical experience in Azure Cloud Administrat
                    MySQL Database
                      ecommerce
 
-**Screenshot:**
+## Azure Architecture
 
-![Azure architecture diagram](screenshots/CloudCart.png)
-
-
+![Azure Architecture Diagram](screenshots/CloudCart.png)
 ```
 
 ### Supporting Azure Infrastructure
