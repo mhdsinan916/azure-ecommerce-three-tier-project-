@@ -87,6 +87,7 @@ The primary objective is to gain practical experience in Azure Cloud Administrat
 ## Azure Architecture
 
 ![Azure Architecture Diagram](screenshots/CloudCart.png)
+
 ```
 
 ### Supporting Azure Infrastructure
