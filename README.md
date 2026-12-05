@@ -58,6 +58,11 @@ The primary objective is to gain practical experience in Azure Cloud Administrat
 | Azure Monitor | Monitoring service |
 
 ## 4. Architecture Design
+### 4.1 
+**Screenshot:**
+![Azure Application Gateway Architecture](screenshots/CloudCart.png)
+
+
 
 ### Three-Tier Application Architecture
 
@@ -84,10 +89,9 @@ The primary objective is to gain practical experience in Azure Cloud Administrat
                    MySQL Database
                      ecommerce
 
-## Azure Architecture Diagram
 
 
-![Azure Application Gateway Architecture](screenshots/CloudCart.png)
+
 
 
 ### Supporting Azure Infrastructure
