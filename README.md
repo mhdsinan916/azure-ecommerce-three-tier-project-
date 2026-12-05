@@ -86,7 +86,7 @@ The primary objective is to gain practical experience in Azure Cloud Administrat
 
 **Screenshot:**
 
-![Azure architecture diagram](screenshots/CloudCart Azure Three-Tier Architecture (1).png)
+![Azure architecture diagram](screenshots/CloudCart.png)
 
 
 ```
