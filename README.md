@@ -58,8 +58,7 @@ The primary objective is to gain practical experience in Azure Cloud Administrat
 | Azure Monitor | Monitoring service |
 
 ## 4. Architecture Design
-### 4.1 
-**Screenshot:**
+
 ![Azure Application Gateway Architecture](screenshots/CloudCart.png)
 
 
