@@ -66,32 +66,28 @@ The primary objective is to gain practical experience in Azure Cloud Administrat
 ### Three-Tier Application Architecture
 
 ```text
-                     INTERNET
-                         |
-                         v
-              AZURE APPLICATION GATEWAY
-                         |
-                         v
-                  FRONTEND TIER
-                Frontend Virtual Machine
-                   Nginx Web Server
-               HTML / CSS / JavaScript
-                         |
-                         v
-                  BACKEND TIER
-                Backend Virtual Machine
-                  Python Flask API
-                      Gunicorn
-                         |
-                         v
-                  DATABASE TIER
-                   MySQL Database
-                     ecommerce
-
-
-
-
-
+                    INTERNET
+                       |
+                       v
+            AZURE APPLICATION GATEWAY
+                       |
+                       v
+                 FRONTEND TIER
+              Frontend Virtual Machine
+                 Nginx Web Server
+             HTML / CSS / JavaScript
+                       |
+                       v
+                 BACKEND TIER
+              Backend Virtual Machine
+                Python Flask API
+                    Gunicorn
+                       |
+                       v
+                DATABASE TIER
+                  MySQL Database
+                    ecommerce
+```
 
 ### Supporting Azure Infrastructure
 
@@ -104,6 +100,8 @@ The primary objective is to gain practical experience in Azure Cloud Administrat
 - Application Gateway
 - Azure Key Vault
 - Azure Monitor
+
+
 
 ## 5. Azure Infrastructure Deployment
 
